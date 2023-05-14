@@ -20,4 +20,6 @@ As like command, Every event handled by a specific event handler which call the 
 
 ![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/ae2f0d86-3e09-42e5-8540-51e3fa135799)
 
-Finally, service call the repository and create a new entry to the database. In our example, user service call the repository and create a user to the database.
+Finally, service call the repository and create a new entry to the database. In our example, user service call the repository and create a user to the database. 
+
+![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/776f4a93-5425-469d-9b05-0b4ffc3bb77d)
