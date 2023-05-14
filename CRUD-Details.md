@@ -23,3 +23,20 @@ As like command, Every event handled by a specific event handler which call the 
 Finally, service call the repository and create a new entry to the database. In our example, user service call the repository and create a user to the database. 
 
 ![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/776f4a93-5425-469d-9b05-0b4ffc3bb77d)
+
+## Read:
+For reading data from database, at first we go to the controller and create an endpoints using GET method. As per we know, for reading or retrieving data from database need to execute QUERY from controller. In our example for reading users data execute **ListUsersQuery**
+
+![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/03a57e2a-daf4-4fbd-b968-1c5c93e64fdc)
+
+As like command, every Query handled by a specific Query handler. Query call the aggregate service for reading data. In our example ListUsersQuery handled by the **ListUsersHandler** handler. Here is the example code of **ListUsersHandler**
+
+![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/ac8870ab-bcc7-4336-8282-97523ba37631)
+
+Query handler call the aggregate service and then aggregate service directly call the service. In our example ListUserHandler call the userAggregate service and user Aggregate service call the user service..
+
+![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/cd9364ff-24cf-45ca-9b3e-119271418ad6)
+
+Finally, User service call the repository and retrieve the data..
+
+![image](https://github.com/dev-Anamul/nest-cqrs-crud/assets/89156914/73d7dc65-294c-449d-a622-45908d4e54ac)
